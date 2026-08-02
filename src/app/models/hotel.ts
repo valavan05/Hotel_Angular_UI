@@ -1,0 +1,19 @@
+export interface Hotel
+{
+    hotelId:number;
+    hotelCode:string;
+    hotelName:string;
+    city:string;
+    address?:string;
+    starRating:number;
+    roomType:string;
+    pricePerNight:string;
+    totalRooms:number;
+    availableRooms:number;
+    contactNumber:string;
+    isActive:boolean;
+    createdBy?:string;
+    createdDate?:string;
+    updatedBy?:string;
+    updatedDate?:string;
+}

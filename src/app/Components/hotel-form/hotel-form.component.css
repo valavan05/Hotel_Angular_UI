@@ -1,0 +1,79 @@
+.error-text {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 600;
+  color: #d32f2f;
+}
+
+.error-text mat-icon {
+  font-size: 16px;
+  vertical-align: middle;
+}
+
+::ng-deep .mat-mdc-form-field.mat-form-field-invalid .mat-mdc-floating-label {
+  color: #d32f2f !important;
+  font-weight: bold;
+}
+
+.form-field {
+  margin-bottom: 10px;
+}
+
+/* Hotel Form */
+.hotel-form-small .mat-mdc-form-field {
+  font-size: 14px;
+  min-height: 35px;
+  width: 100%;
+}
+
+.hotel-form-small .mat-mdc-form-field-flex {
+  padding: 0 8px;
+}
+
+.hotel-form-small .mat-mdc-input-element {
+  height: 28px;
+  padding: 0 8px;
+  font-size: 14px;
+  line-height: 28px;
+}
+
+.hotel-form-small .mat-mdc-floating-label {
+  font-size: 12px;
+}
+
+.hotel-form-small .mat-mdc-form-field-subscript-wrapper {
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.hotel-form-small .mat-radio-button .mat-radio-label {
+  font-size: 13px;
+  margin-right: 8px;
+}
+
+.hotel-form-small .mat-radio-container {
+  height: 20px;
+}
+
+.hotel-form-small textarea.mat-mdc-input-element {
+  height: auto;
+  min-height: 50px;
+  padding: 4px 8px;
+  font-size: 14px;
+  line-height: 20px;
+  resize: vertical;
+}
+
+/* Dialog Layout */
+.hotel-form-small {
+  padding: 15px;
+}
+
+.hotel-form-small h3 {
+  margin-bottom: 20px;
+}
+
+.hotel-form-small button {
+  margin-right: 10px;
+}
